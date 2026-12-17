@@ -1,0 +1,9 @@
+{
+  "fold_reports": 400,
+  "table_cells": 105,
+  "passed": 105,
+  "mismatches": [],
+  "pending": 0,
+  "fresh_hypermil_folds": 20,
+  "other_verified_folds": 380
+}

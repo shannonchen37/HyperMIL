@@ -1,0 +1,18 @@
+{
+  "method": "HyperMIL",
+  "cohort": "CHOL",
+  "fold": 0,
+  "cindex": 0.631578947368421,
+  "checkpoint_sha256": "591683cff88c7e1ee4400116215f06ee048c9efa0f6ce80a6e4fb9d49b8cc23c",
+  "split_sha256": "74bc002f17453ea60d27697bf1d722dec6a387301aa9595fbb58dfe7a6591dab",
+  "strict_load": true,
+  "fresh_forward": true,
+  "engine_sha256": "1be83f2efc55b7cccae284baaca5d96fe8244608d5d983bb1cffabadbe0df939",
+  "interface_sha256": "e0141ba0baab578efd5a6fa61ce4a9ec13bd87609d07a6c09aa64eed8fd32f78",
+  "config_sha256": "d32377b42ba98c0f76bb064a7e583c4b2468c418aa5adce8bc79026688fa048b",
+  "max_patches": null,
+  "status": "PASS",
+  "scope": "Single-model release regression using repository-relative paths",
+  "launched_outside_repository": true,
+  "checkpoint_filename": "hypermil_chol_fold0.pt"
+}

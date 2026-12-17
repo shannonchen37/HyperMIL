@@ -1,0 +1,10 @@
+{
+  "files": 400,
+  "bytes": 914128260,
+  "largest_bytes": 9647015,
+  "over_100_MiB": [],
+  "tensor_identity": "ALL_PASS",
+  "original_workspace_modified": false,
+  "fresh_hypermil_folds": 20,
+  "other_verified_folds": 380
+}

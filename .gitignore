@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+._*
+.DS_Store
+configs/paths.local.yaml
+checkpoints/*.pt
+runs/
+results/eval/
+results/run_status.json
+data/
+/.cache/huggingface/
